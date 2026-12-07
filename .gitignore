@@ -1,0 +1,11 @@
+# Compiled Java artifacts
+*.class
+out/
+target/
+build/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.DS_Store
